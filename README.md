@@ -2,7 +2,6 @@
 
 > Tự động phát hiện và gửi giftcode Genshin Impact mới vào Discord mỗi giờ.
 
-![Release](https://img.shields.io/github/v/release/tuananh511/discordXgenshin-giftcode-notifier?style=flat-square)
 ![License](https://img.shields.io/github/license/tuananh511/discordXgenshin-giftcode-notifier?style=flat-square)
 ![Build](https://img.shields.io/github/actions/workflow/status/tuananh511/discordXgenshin-giftcode-notifier/notify.yml?style=flat-square)
 
